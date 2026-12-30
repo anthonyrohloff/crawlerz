@@ -4,6 +4,8 @@
 #include "monster.h"
 #include "crawler.h"
 
-void fight(crawler c, monster m);
+void wait_for_enter(void);
+
+bool fight(crawler *c);
 
 #endif
