@@ -3,16 +3,7 @@
 #include <time.h>
 
 #include "crawler.h"
-
-typedef struct {
-	int health;
-	int attack;
-} monster;
-
-void init_monster(monster *m) {
-	m->health = 20;
-	m->attack = 5;
-}
+#include "monster.h"
 
 void main() {
 	srand(time(NULL));
@@ -21,11 +12,13 @@ void main() {
 	printf("Health: %d\n", c.health);
 	printf("Strength: %d\n", c.strength);
 	printf("Dexterity: %d\n", c.dexterity);
-	printf("Intelligence: %d\n", c.intelligence);
+	printf("Intelligence: %d\n\n\n\n\n", c.intelligence);
 
 
 	monster m;
 	init_monster(&m);
+	printf("Health: %d\n", m.health);
+	printf("Attack: %d\n", m.attack);
 
 	while (c.health > 0 && m.health > 0) {
 		printf("Crawler's health: %d\n", c.health);

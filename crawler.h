@@ -8,7 +8,6 @@ typedef struct crawler {
 	int intelligence;
 } crawler;
 
-// A crawler gets 30 stat_points to allocate between its 4 stats
 void init_crawler(crawler *c);
 
 #endif

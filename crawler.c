@@ -3,11 +3,10 @@
 
 #include "crawler.h"
 
-// A crawler gets 30 stat_points to allocate between its 4 stats
 void init_crawler(crawler *c) {
 	int stat_points = 30; // Number of points to be allocated between each stat
 
-	c->health = rand() % (21 - 8 + 1) + 8; // range of 15 to 8
+	c->health = rand() % (21 - 8 + 1) + 8; 
 	stat_points -= c->health;
 
 	if (stat_points > 16) {
