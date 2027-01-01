@@ -8,7 +8,7 @@ typedef struct crawler {
 	int strength;
 	int dexterity;
 	int intelligence;
-	weapon;
+	weapon equipped_weapon;
 } crawler;
 
 void init_crawler(crawler *c);

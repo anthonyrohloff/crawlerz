@@ -6,6 +6,8 @@
 
 void wait_for_enter(void);
 
+int calculate_damage(crawler c, weapon w);
+
 bool fight(crawler *c);
 
 #endif

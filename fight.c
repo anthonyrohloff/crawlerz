@@ -10,6 +10,12 @@ void wait_for_enter(void) {
 	} while ((c != '\n') && (c != EOF));
 }
 
+int calculate_damage(crawler c, weapon w) {
+	if (w.class == "strength") {
+		return ((c.strength/2) * (w.damage/2));
+	}
+}
+
 bool fight(crawler *c) {
 	
 	monster m;
